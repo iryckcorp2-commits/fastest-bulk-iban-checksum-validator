@@ -1,0 +1,1 @@
+Setuju submit IBAN $2 (repo, secrets, GitHub Actions)

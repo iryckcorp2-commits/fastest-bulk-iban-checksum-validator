@@ -1,0 +1,2 @@
+{"agent_id": "923b6a6c-dc4d-467f-a327-7a6380dea3f8", "message_id": "01a28663-61b1-764c-8202-3b4e79d88e06", "created_at": 1797551158, "input_tokens": 2923503, "output_tokens": 15148, "model": "ipnext/p5.1-v5"}
+{"agent_id": "b354e355-d353-4851-87d0-54e7e023fbfd", "message_id": "01a28663-2c9a-7d05-a8a9-1ffbd91d9d5a", "created_at": 1797550991, "input_tokens": 322088, "output_tokens": 1933, "model": "ipnext/p5.1-v5"}
